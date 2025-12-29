@@ -50,11 +50,4 @@ Open to AI/ML, Data Engineer, Data Analyst, Business Analyst or Data Scientist r
 <img alt="Solidity" src="https://raw.githubusercontent.com/ethereum/ethereum-org-website/master/src/assets/solidity-logo.svg" width="28" />
 <img alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="28" />
 
----
 
-If you'd like, I can:
-- Walk you step-by-step in the web UI and paste each file while you watch (I’ll give the exact click & paste instructions).  
-- Generate and paste the exact index.html + project skeleton files for you to copy/paste.  
-- Create the files as a shell script (to run locally) so you can scaffold the repo in one go.
-
-Which one do you want now — (A) Step‑by‑step web UI walkthrough, (B) CLI scaffold script, or (C) paste me the README and I’ll expand it with badges/icons and index.html you can copy/paste?# About-Me
